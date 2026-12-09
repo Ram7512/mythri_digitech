@@ -1,39 +1,43 @@
+﻿import mythriLogo from '../assets/mythri-logo.png'
 import { footerGroups } from '../data/footer'
 
 function Footer() {
   return (
-    <footer className="bg-slate-950 px-5 pb-8 pt-14 text-white sm:px-8 lg:px-12">
+    <footer className="border-t border-sky-800 bg-linear-to-br from-[#092f49] via-[#0b263c] to-[#101e29] px-5 pt-12 pb-6 text-white sm:px-8 lg:px-12 lg:pt-16">
       <div className="mx-auto max-w-7xl">
-        <div className="grid gap-10 border-b border-white/10 pb-12 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr]">
-          <div className="max-w-sm">
-            <a aria-label="Mythri home" className="inline-flex items-center gap-2.5" href="#home">
-              <span className="grid size-9 place-items-center rounded-xl bg-gradient-to-br from-teal-500 to-blue-700 text-lg font-bold text-white">M</span>
-              <span className="text-lg font-extrabold tracking-[0.12em] text-white">MYTHRI<span className="text-teal-400">.</span></span>
+        <div className="grid grid-cols-2 gap-x-6 gap-y-9 border-b border-white/15 pb-10 lg:grid-cols-[1.65fr_1fr_1fr_1fr] lg:gap-10">
+          <div className="col-span-2 max-w-sm lg:col-span-1">
+            <a aria-label="Mythri Digitech home" className="inline-flex rounded-lg bg-white px-4 py-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-300" href="#home">
+              <img alt="Mythri Digitech Solutions Private Limited" className="h-12 w-auto max-w-52 object-contain" height={48} src={mythriLogo} />
             </a>
-            <p className="mt-5 text-sm leading-6 text-slate-400">
-              Practical digital services to help people and businesses take their next step with confidence.
+            <p className="mt-5 max-w-xs text-sm leading-relaxed text-slate-200">
+              Digital payments, banking, and everyday services for individuals and businesses.
             </p>
-            <a className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-teal-300 hover:text-teal-200" href="#contact">
+            <a className="mt-5 inline-flex min-h-10 items-center gap-2 rounded-lg border border-sky-300/50 px-4 text-sm font-semibold text-sky-100 transition-colors hover:border-sky-200 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-300" href="#contact">
               Get in touch <span aria-hidden="true">↗</span>
             </a>
           </div>
 
-          {footerGroups.map((group) => (
-            <div key={group.title}>
-              <h2 className="text-sm font-semibold text-white">{group.title}</h2>
-              <ul className="mt-5 grid gap-3">
-                {group.links.map((link) => (
-                  <li key={link.label}>
-                    <a className="text-sm text-slate-400 transition hover:text-teal-300" href={link.href}>{link.label}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+          <nav aria-label="Footer navigation" className="contents">
+            {footerGroups.map((group) => (
+              <div className="min-w-0" key={group.title}>
+                <h2 className="text-sm font-semibold text-white">{group.title}</h2>
+                <ul className="mt-3 grid gap-2">
+                  {group.links.map((link) => (
+                    <li key={link.label}>
+                      <a className="inline-block rounded-sm py-1 text-sm text-slate-200 transition-colors hover:text-sky-300 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-300" href={link.href}>{link.label}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </nav>
         </div>
-        <div className="flex flex-col gap-3 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Mythri Digital. All rights reserved.</p>
-          <p>Made for clearer, more connected everyday services.</p>
+        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 pt-5 text-xs text-slate-300">
+          <p>© {new Date().getFullYear()} Mythri Digitech Solutions Private Limited. All rights reserved.</p>
+          <a className="inline-flex items-center gap-2 rounded-sm py-1 font-medium text-sky-200 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-300" href="#home">
+            Back to top <span aria-hidden="true">↑</span>
+          </a>
         </div>
       </div>
     </footer>

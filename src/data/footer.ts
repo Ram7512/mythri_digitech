@@ -13,14 +13,13 @@ export const footerGroups: FooterGroup[] = [
     title: 'Discover',
     links: [
       { label: 'Insights', href: '#insights' },
-      { label: 'Why choose Mythri', href: '#how-it-works' },
-      { label: 'Get in touch', href: '#contact' },
+      { label: 'Our impact', href: '#impact-heading' },
+      { label: 'FAQs', href: '#faq' },
     ],
   },
   {
     title: 'Connect',
     links: [
-      { label: 'Support', href: '#contact' },
       { label: 'Business partnerships', href: '#for-business' },
       { label: 'Contact us', href: '#contact' },
     ],
