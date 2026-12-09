@@ -1,8 +1,28 @@
-// import React from 'react'
+import Footer from '../components/footer'
+import Header from '../components/header'
+import {
+  BusinessSection,
+  ContactSection,
+  InsightsSection,
+  ProcessSection,
+} from '../components/sections'
+import HeroSection from '../components/hero-section'
+import ServicesSection from '../components/services-section'
 
-const Home = () => {
+function Home() {
   return (
-    <div>Demo Welcome page</div>
+    <div className="min-h-screen bg-white">
+      <Header />
+      <main>
+        <HeroSection />
+        <ServicesSection />
+        <ProcessSection />
+        <BusinessSection />
+        <InsightsSection />
+        <ContactSection />
+      </main>
+      <Footer />
+    </div>
   )
 }
 
