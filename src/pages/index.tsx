@@ -1,9 +1,9 @@
+import { FaqSection, ImpactSection, InsightsSection, TestimonialsSection } from '../components/community-sections'
 import Footer from '../components/footer'
 import Header from '../components/header'
 import {
   BusinessSection,
   ContactSection,
-  InsightsSection,
   WhyChooseUsSection,
 } from '../components/sections'
 import HeroSection from '../components/hero-section'
@@ -18,7 +18,10 @@ function Home() {
         <ServicesSection />
         <WhyChooseUsSection />
         <BusinessSection />
+        <TestimonialsSection />
         <InsightsSection />
+        <FaqSection />
+        <ImpactSection />
         <ContactSection />
       </main>
       <Footer />
