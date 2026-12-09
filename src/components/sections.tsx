@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { businessFeatures, insights, whyChooseChallenges, whyChooseFeatures } from '../data/home'
+import { businessFeatures, whyChooseChallenges, whyChooseFeatures } from '../data/home'
 import { Icon } from './header'
 
 export function WhyChooseUsSection() {
@@ -163,46 +163,6 @@ export function BusinessSection() {
               <h3 className="mt-4 font-semibold text-white">{item.title}</h3>
               <p className="mt-2 text-sm leading-6 text-slate-300">{item.text}</p>
             </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  )
-}
-
-export function InsightsSection() {
-  return (
-    <section className="scroll-mt-24 bg-white px-5 py-20 sm:px-8 lg:px-12 lg:py-24" id="insights">
-      <div className="mx-auto max-w-7xl">
-        <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
-          <div className="max-w-2xl">
-            <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-teal-700">Ideas and insights</p>
-            <h2 className="text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">A little more clarity, one read at a time.</h2>
-            <p className="mt-4 leading-7 text-slate-600">Thoughtful notes on making digital services work better in everyday life.</p>
-          </div>
-          <a className="inline-flex items-center gap-2 text-sm font-semibold text-teal-700 hover:text-teal-900" href="#contact">
-            Visit the insights hub <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-        <div className="mt-10 grid gap-5 md:grid-cols-3">
-          {insights.map((article) => (
-            <article className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg" key={article.title}>
-              <div className={`grid h-44 place-items-center bg-gradient-to-br ${article.tint}`}>
-                <span className="grid size-16 place-items-center rounded-2xl bg-white/80 text-slate-700 shadow-sm">
-                  <Icon className="size-8" name={article.icon} />
-                </span>
-              </div>
-              <div className="p-6">
-                <div className="flex items-center justify-between gap-3 text-xs">
-                  <span className="font-semibold text-teal-700">{article.category}</span>
-                  <span className="text-slate-500">{article.readTime}</span>
-                </div>
-                <h3 className="mt-4 text-lg font-semibold leading-7 text-slate-900">{article.title}</h3>
-                <a className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-slate-700 hover:text-teal-700" href="#contact">
-                  Read article <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </article>
           ))}
         </div>
       </div>
