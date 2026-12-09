@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import mythriLogo from '../assets/mythri-logo.png'
 import type { ChevronProps, IconName, IconProps } from '../types/icons'
 import type { MenuItem, MenuLinksProps, NavItem } from '../types/navigation'
 
@@ -301,12 +302,11 @@ function Header() {
             href="#home"
             onClick={closeMenus}
           >
-            <span className="grid size-9 place-items-center rounded-xl bg-gradient-to-br from-teal-500 to-blue-700 text-lg font-bold text-white shadow-sm">
-              M
-            </span>
-            <span className="text-lg font-extrabold tracking-[0.12em] text-slate-800">
-              MYTHRI<span className="text-teal-600">.</span>
-            </span>
+            <img
+              alt="Mythri Digitech Solutions Private Limited"
+              className="h-[4.25rem] w-[6.25rem] shrink-0 object-contain sm:w-[7.5rem]"
+              src={mythriLogo}
+            />
           </a>
 
           <button

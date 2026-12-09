@@ -32,28 +32,14 @@ export default function HeroSection() {
   const activeSlide = heroSlides[activeIndex]
 
   return (
-    <section className="relative isolate overflow-hidden bg-slate-950" id="home">
-      <div className="absolute inset-0">
-        {heroSlides.map((slide, index) => (
-          <img
-            alt=""
-            aria-hidden="true"
-            className={`absolute inset-0 size-full object-cover transition-all duration-1000 ${
-              index === activeIndex ? 'scale-100 opacity-30' : 'scale-105 opacity-0'
-            }`}
-            key={slide.image}
-            loading={index === 0 ? 'eager' : 'lazy'}
-            src={slide.image}
-          />
-        ))}
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/95 to-slate-950/45" />
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-slate-950/20" />
-      </div>
+    <section className="relative isolate overflow-hidden bg-white" id="home">
+      <div aria-hidden="true" className="pointer-events-none absolute -left-40 top-16 size-[28rem] rounded-full bg-sky-100/70 blur-3xl" />
+      <div aria-hidden="true" className="pointer-events-none absolute -right-36 -top-32 size-[34rem] rounded-full bg-amber-100/50 blur-3xl" />
 
-      <div className="relative mx-auto grid min-h-[680px] max-w-[1400px] items-center gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[0.88fr_1.12fr] lg:px-12 lg:py-20">
-        <div className="relative z-10 max-w-xl text-white">
-          <p className="mb-5 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.24em] text-teal-300">
-            <span className="h-px w-8 bg-teal-300" />
+      <div className="relative mx-auto grid min-h-[640px] max-w-[1400px] items-center gap-12 px-5 py-14 sm:px-8 lg:grid-cols-[0.88fr_1.12fr] lg:px-12 lg:py-20">
+        <div className="relative z-10 max-w-xl text-slate-900">
+          <p className="mb-5 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.24em] text-blue-700">
+            <span className="h-px w-8 bg-amber-500" />
             {activeSlide.eyebrow}
           </p>
           <h1
@@ -61,23 +47,23 @@ export default function HeroSection() {
             key={`title-${activeIndex}`}
           >
             {activeSlide.title}
-            <span className="mt-2 block text-teal-300">{activeSlide.highlight}</span>
+            <span className="mt-2 block bg-gradient-to-r from-sky-500 to-blue-800 bg-clip-text text-transparent">{activeSlide.highlight}</span>
           </h1>
           <p
-            className="hero-copy-enter mt-6 max-w-lg text-base leading-7 text-slate-200 sm:text-lg"
+            className="hero-copy-enter mt-6 max-w-lg text-base leading-7 text-slate-600 sm:text-lg"
             key={`copy-${activeIndex}`}
           >
             {activeSlide.description}
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
-              className="inline-flex min-h-13 items-center gap-3 rounded-full bg-white px-6 text-sm font-bold text-slate-950 shadow-xl transition hover:-translate-y-1 hover:bg-teal-50"
+              className="inline-flex min-h-13 items-center gap-3 rounded-full bg-gradient-to-r from-sky-500 to-blue-800 px-6 text-sm font-bold text-white shadow-lg shadow-blue-900/20 transition hover:-translate-y-1 hover:shadow-xl"
               href={activeSlide.primaryHref}
             >
               {activeSlide.primaryLabel} <span aria-hidden="true">↗</span>
             </a>
             <a
-              className="inline-flex min-h-13 items-center rounded-full border border-white/25 px-6 text-sm font-semibold text-white backdrop-blur transition hover:border-white/60 hover:bg-white/10"
+              className="inline-flex min-h-13 items-center rounded-full border border-blue-200 bg-white/70 px-6 text-sm font-semibold text-blue-900 backdrop-blur transition hover:border-blue-400 hover:bg-blue-50"
               href={activeSlide.secondaryHref}
             >
               {activeSlide.secondaryLabel}
@@ -87,7 +73,7 @@ export default function HeroSection() {
           <div className="mt-10 flex items-center gap-4">
             <button
               aria-label="Previous slide"
-              className="grid size-11 place-items-center rounded-full border border-white/20 text-white transition hover:border-teal-300 hover:text-teal-300"
+              className="grid size-11 place-items-center rounded-full border border-blue-200 bg-white text-blue-800 shadow-sm transition hover:border-blue-500 hover:bg-blue-50"
               onClick={() => showSlide(activeIndex - 1)}
               type="button"
             >
@@ -95,7 +81,7 @@ export default function HeroSection() {
             </button>
             <button
               aria-label="Next slide"
-              className="grid size-11 place-items-center rounded-full border border-white/20 text-white transition hover:border-teal-300 hover:text-teal-300"
+              className="grid size-11 place-items-center rounded-full border border-blue-200 bg-white text-blue-800 shadow-sm transition hover:border-blue-500 hover:bg-blue-50"
               onClick={() => showSlide(activeIndex + 1)}
               type="button"
             >
@@ -107,7 +93,7 @@ export default function HeroSection() {
                   aria-label={`Show ${slide.title} slide`}
                   aria-selected={index === activeIndex}
                   className={`h-1.5 rounded-full transition-all ${
-                    index === activeIndex ? 'w-10 bg-teal-300' : 'w-4 bg-white/35 hover:bg-white/70'
+                    index === activeIndex ? 'w-10 bg-blue-700' : 'w-4 bg-blue-200 hover:bg-blue-400'
                   }`}
                   key={slide.title}
                   onClick={() => showSlide(index)}
@@ -120,6 +106,7 @@ export default function HeroSection() {
         </div>
 
         <div className="relative min-h-[420px] lg:min-h-[520px]" aria-label="Featured services carousel">
+          <div aria-hidden="true" className="absolute inset-5 rounded-[2rem] bg-gradient-to-br from-sky-100 via-white to-amber-100/70" />
           {heroSlides.map((slide, index) => (
             <article
               aria-hidden={index !== activeIndex}
@@ -132,17 +119,17 @@ export default function HeroSection() {
               }`}
               key={slide.image}
             >
-              <div className="relative h-[420px] w-full overflow-hidden rounded-[2rem] border border-white/15 shadow-2xl shadow-black/30 sm:h-[500px] lg:h-[520px]">
+              <div className="relative h-[420px] w-full overflow-hidden rounded-[2rem] border border-white shadow-2xl shadow-blue-950/15 sm:h-[500px] lg:h-[520px]">
                 <img
                   alt={slide.imageAlt}
                   className="size-full object-cover"
                   loading={index === 0 ? 'eager' : 'lazy'}
                   src={slide.image}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/5 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/5 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
                   <div className="max-w-md rounded-2xl border border-white/20 bg-slate-950/55 p-5 backdrop-blur-md">
-                    <p className="text-xs font-bold uppercase tracking-[0.18em] text-teal-300">{slide.cardLabel}</p>
+                    <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-300">{slide.cardLabel}</p>
                     <p className="mt-2 text-xl font-semibold text-white">{slide.cardTitle}</p>
                   </div>
                 </div>

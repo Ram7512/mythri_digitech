@@ -7,10 +7,19 @@ export type HeroService = {
   accent: string
 }
 
-export type ProcessStep = {
-  number: string
+export type WhyChooseFeature = {
   title: string
-  description: string
+  text: string
+  icon: IconName
+  image: string
+  imageAlt: string
+}
+
+export type WhyChooseChallenge = {
+  title: string
+  text: string
+  image: string
+  imageAlt: string
 }
 
 export type InsightItem = {

@@ -4,7 +4,7 @@ import {
   BusinessSection,
   ContactSection,
   InsightsSection,
-  ProcessSection,
+  WhyChooseUsSection,
 } from '../components/sections'
 import HeroSection from '../components/hero-section'
 import ServicesSection from '../components/services-section'
@@ -16,7 +16,7 @@ function Home() {
       <main>
         <HeroSection />
         <ServicesSection />
-        <ProcessSection />
+        <WhyChooseUsSection />
         <BusinessSection />
         <InsightsSection />
         <ContactSection />

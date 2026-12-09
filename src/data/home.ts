@@ -1,4 +1,11 @@
-import type { BusinessFeature, HeroService, HeroSlide, InsightItem, ProcessStep } from '../types/home'
+import type {
+  BusinessFeature,
+  HeroService,
+  HeroSlide,
+  InsightItem,
+  WhyChooseChallenge,
+  WhyChooseFeature,
+} from '../types/home'
 
 export const heroSlides: HeroSlide[] = [
   {
@@ -114,21 +121,61 @@ export const heroServices: HeroService[] = [
   },
 ]
 
-export const steps: ProcessStep[] = [
+export const whyChooseChallenges: WhyChooseChallenge[] = [
   {
-    number: '01',
-    title: 'Choose a service',
-    description: 'Browse the service areas and select what you need, whenever you need it.',
+    title: 'Essential services, closer to home',
+    text: 'Make everyday financial needs easier to access in the communities where people live and work.',
+    image: heroSlides[0].image,
+    imageAlt: 'Customer using a digital payment service',
   },
   {
-    number: '02',
-    title: 'Share a few details',
-    description: 'Follow a clear guided flow designed to keep the important steps easy.',
+    title: 'Fewer stops for everyday tasks',
+    text: 'Bring common payments and useful services together instead of sending people in different directions.',
+    image: heroSlides[1].image,
+    imageAlt: 'Students working together on their education',
   },
   {
-    number: '03',
-    title: 'Move forward',
-    description: 'Review your choices and continue with confidence from one convenient place.',
+    title: 'More ways to plan ahead',
+    text: 'Make it easier for customers to discover financial and travel options that fit their needs.',
+    image: heroSlides[2].image,
+    imageAlt: 'Small business team planning their next steps',
+  },
+  {
+    title: 'More opportunity for local businesses',
+    text: 'Help neighborhood service partners offer more value to the people who visit them.',
+    image: heroSlides[3].image,
+    imageAlt: 'Customer making a digital transaction',
+  },
+]
+
+export const whyChooseFeatures: WhyChooseFeature[] = [
+  {
+    icon: 'building',
+    title: 'A closer service network',
+    text: 'Connect customers with useful services through familiar local businesses.',
+    image: heroSlides[0].image,
+    imageAlt: 'Local customer accessing digital financial services',
+  },
+  {
+    icon: 'spark',
+    title: 'Everyday needs, connected',
+    text: 'Bring payments, travel, insurance, and more into one convenient experience.',
+    image: heroSlides[4].image,
+    imageAlt: 'Secure digital service shown on a mobile device',
+  },
+  {
+    icon: 'shield',
+    title: 'Dependable digital journeys',
+    text: 'Thoughtful service flows help people take each next step with confidence.',
+    image: heroSlides[3].image,
+    imageAlt: 'Customer completing a digital money transfer',
+  },
+  {
+    icon: 'users',
+    title: 'Tools for local businesses',
+    text: 'Give service partners practical ways to support the needs of their communities.',
+    image: heroSlides[2].image,
+    imageAlt: 'Business team discussing new opportunities',
   },
 ]
 
