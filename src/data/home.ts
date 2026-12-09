@@ -2,7 +2,6 @@ import type {
   BusinessFeature,
   HeroService,
   HeroSlide,
-  InsightItem,
   WhyChooseChallenge,
   WhyChooseFeature,
 } from '../types/home'
@@ -176,30 +175,6 @@ export const whyChooseFeatures: WhyChooseFeature[] = [
     text: 'Give service partners practical ways to support the needs of their communities.',
     image: heroSlides[2].image,
     imageAlt: 'Business team discussing new opportunities',
-  },
-]
-
-export const insights: InsightItem[] = [
-  {
-    category: 'Everyday finance',
-    title: 'A practical checklist for staying on top of recurring payments',
-    readTime: '5 min read',
-    tint: 'from-teal-100 to-cyan-50',
-    icon: 'calendar',
-  },
-  {
-    category: 'For growing teams',
-    title: 'Small workflow improvements that make a busy day feel lighter',
-    readTime: '4 min read',
-    tint: 'from-indigo-100 to-sky-50',
-    icon: 'users',
-  },
-  {
-    category: 'Digital services',
-    title: 'What to look for when choosing a secure online service',
-    readTime: '6 min read',
-    tint: 'from-amber-100 to-orange-50',
-    icon: 'shield',
   },
 ]
 

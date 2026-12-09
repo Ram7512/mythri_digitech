@@ -22,14 +22,6 @@ export type WhyChooseChallenge = {
   imageAlt: string
 }
 
-export type InsightItem = {
-  category: string
-  title: string
-  readTime: string
-  tint: string
-  icon: IconName
-}
-
 export type BusinessFeature = {
   icon: IconName
   title: string
